@@ -1,0 +1,28 @@
+.landing {
+  display:grid; place-items:center; min-height: 100vh;
+  background:
+    radial-gradient(1000px 600px at 50% -20%, rgba(3, 180, 255, .06), transparent),
+    radial-gradient(800px 500px at 10% 120%, rgba(34, 211, 238, .06), transparent),
+    var(--bg);
+}
+
+.ppx-center { width: min(820px, 92%); display:grid; gap: 18px; justify-items:center; margin-top: 3vh; }
+.ppx-title { display:inline-flex; align-items: baseline; gap: 10px; user-select: none; }
+.ppx-title-main { font-size: clamp(36px, 6.2vw, 64px); font-weight: 700; letter-spacing: .5px; color: #eef5ff; text-shadow: 0 6px 30px rgba(3, 180, 255, .15); }
+.ppx-pro-chip { align-self: center; font-size: 14px; color: #0b1017; background: linear-gradient(90deg, var(--accent), var(--accent-2)); padding: 4px 10px; border-radius: 999px; font-weight: 700; }
+
+.ppx-prompt { width: 100%; display:grid; grid-template-columns: 1fr auto auto; align-items:center; background: var(--panel-2); border: 1px solid var(--border); border-radius: 18px; padding: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.02); }
+.ppx-input { background: transparent; color: var(--text); border: none; outline: none; font-size: 15.5px; padding: 10px 12px; }
+.ppx-input::placeholder { color: #95a0b8; }
+.ppx-input-tools { display:flex; gap: 12px; align-items:center; padding: 0 10px; }
+.ppx-input-tools button { width: 32px; height: 32px; border-radius: 8px; background: #0e141d; color: #9db1c9; border: 1px solid var(--border); display:grid; place-items:center; cursor: pointer; }
+.ppx-input-tools button:hover { color: #cfe6ff; border-color: #2a3548; }
+.ppx-send { width: 44px; height: 44px; border-radius: 12px; border: none; cursor: pointer; background: linear-gradient(180deg, var(--accent-2), var(--accent)); color: #07202a; font-weight: 900; letter-spacing: .5px; display:grid; place-items:center; box-shadow: 0 8px 22px rgba(3, 195, 255, .25); }
+.ppx-wave { transform: translateY(-2px); }
+.ppx-quick { display:flex; gap: 10px; }
+.ppx-quick button { width: 40px; height: 40px; border-radius: 10px; background: #0e141d; color: #9db1c9; border: 1px solid var(--border); display:grid; place-items:center; cursor: pointer; }
+.ppx-quick button:hover { color: #cfe6ff; border-color: #2a3548; }
+
+@media (max-width: 900px) {
+  .site-shell { grid-template-columns: 76px 1fr; }
+}
